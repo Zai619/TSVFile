@@ -14,6 +14,8 @@ namespace TSVFile
 {
     public partial class frmTSVFile : Form
     {
+        private int _lastSortedColumn = -1;
+        private SortOrder _currentSortOrder = SortOrder.None;
         frmAbout about = new frmAbout();
         WordCollection _WordList = new WordCollection();
         public frmTSVFile()
@@ -93,9 +95,25 @@ namespace TSVFile
             this.tsslMessage.Text = "";
         }
 
-        private void lvwWord_SelectedIndexChanged(object sender, EventArgs e)
-        {
+ 
 
+        private void lvwWord_ColumnClick(object sender, ColumnClickEventArgs e)
+        {
+            if (e.Column == _lastSortedColumn)
+            {
+                _currentSortOrder = (_currentSortOrder == SortOrder.Ascending)
+                                    ? SortOrder.Descending
+                                    : SortOrder.Ascending;
+            }
+            else
+            {
+                _currentSortOrder = SortOrder.Ascending;
+                _lastSortedColumn = e.Column;
+            }
+
+            // 指定比較器並觸發排序
+            lvwWord.ListViewItemSorter = new ListViewItemComparer(e.Column, _currentSortOrder);
+            lvwWord.Sort();
         }
     }
 }

@@ -73,19 +73,19 @@
             // tsmiOpen
             // 
             this.tsmiOpen.Name = "tsmiOpen";
-            this.tsmiOpen.Size = new System.Drawing.Size(224, 30);
+            this.tsmiOpen.Size = new System.Drawing.Size(150, 30);
             this.tsmiOpen.Text = "&Open";
             this.tsmiOpen.Click += new System.EventHandler(this.tsmiOpen_Click);
             // 
             // toolStripSeparator1
             // 
             this.toolStripSeparator1.Name = "toolStripSeparator1";
-            this.toolStripSeparator1.Size = new System.Drawing.Size(221, 6);
+            this.toolStripSeparator1.Size = new System.Drawing.Size(147, 6);
             // 
             // tsmiExit
             // 
             this.tsmiExit.Name = "tsmiExit";
-            this.tsmiExit.Size = new System.Drawing.Size(224, 30);
+            this.tsmiExit.Size = new System.Drawing.Size(150, 30);
             this.tsmiExit.Text = "E&xit";
             this.tsmiExit.Click += new System.EventHandler(this.tsmiExit_Click);
             // 
@@ -122,7 +122,7 @@
             this.lvwWord.TabIndex = 1;
             this.lvwWord.UseCompatibleStateImageBehavior = false;
             this.lvwWord.View = System.Windows.Forms.View.Details;
-            this.lvwWord.SelectedIndexChanged += new System.EventHandler(this.lvwWord_SelectedIndexChanged);
+            this.lvwWord.ColumnClick += new System.Windows.Forms.ColumnClickEventHandler(this.lvwWord_ColumnClick);
             // 
             // chWord
             // 
