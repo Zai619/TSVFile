@@ -49,6 +49,7 @@
             // 
             // mnsWord
             // 
+            this.mnsWord.BackColor = System.Drawing.SystemColors.Info;
             this.mnsWord.Font = new System.Drawing.Font("Microsoft JhengHei UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
             this.mnsWord.ImageScalingSize = new System.Drawing.Size(20, 20);
             this.mnsWord.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
@@ -108,6 +109,7 @@
             // 
             // lvwWord
             // 
+            this.lvwWord.BackColor = System.Drawing.SystemColors.Info;
             this.lvwWord.Columns.AddRange(new System.Windows.Forms.ColumnHeader[] {
             this.chWord,
             this.coPhonogram,
@@ -164,6 +166,7 @@
             // 
             // txtSearch
             // 
+            this.txtSearch.BackColor = System.Drawing.SystemColors.ControlLight;
             this.txtSearch.Font = new System.Drawing.Font("Microsoft JhengHei UI", 9F);
             this.txtSearch.Name = "txtSearch";
             this.txtSearch.Size = new System.Drawing.Size(100, 29);
