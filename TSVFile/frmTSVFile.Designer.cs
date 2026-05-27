@@ -113,13 +113,14 @@
             this.coPhonogram,
             this.chSoundPath,
             this.chExplain});
+            this.lvwWord.Dock = System.Windows.Forms.DockStyle.Fill;
             this.lvwWord.Font = new System.Drawing.Font("微軟正黑體", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
             this.lvwWord.FullRowSelect = true;
             this.lvwWord.HideSelection = false;
-            this.lvwWord.Location = new System.Drawing.Point(0, 72);
+            this.lvwWord.Location = new System.Drawing.Point(0, 33);
             this.lvwWord.Margin = new System.Windows.Forms.Padding(4);
             this.lvwWord.Name = "lvwWord";
-            this.lvwWord.Size = new System.Drawing.Size(1067, 490);
+            this.lvwWord.Size = new System.Drawing.Size(1067, 529);
             this.lvwWord.TabIndex = 1;
             this.lvwWord.UseCompatibleStateImageBehavior = false;
             this.lvwWord.View = System.Windows.Forms.View.Details;
