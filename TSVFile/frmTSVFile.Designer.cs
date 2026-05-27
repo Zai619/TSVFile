@@ -42,6 +42,7 @@
             this.chExplain = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
             this.ssrWord = new System.Windows.Forms.StatusStrip();
             this.tsslMessage = new System.Windows.Forms.ToolStripStatusLabel();
+            this.txtSearch = new System.Windows.Forms.ToolStripTextBox();
             this.mnsWord.SuspendLayout();
             this.ssrWord.SuspendLayout();
             this.SuspendLayout();
@@ -52,7 +53,8 @@
             this.mnsWord.ImageScalingSize = new System.Drawing.Size(20, 20);
             this.mnsWord.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.tsmiFile,
-            this.tsmiHelp});
+            this.tsmiHelp,
+            this.txtSearch});
             this.mnsWord.Location = new System.Drawing.Point(0, 0);
             this.mnsWord.Name = "mnsWord";
             this.mnsWord.Size = new System.Drawing.Size(1067, 33);
@@ -100,7 +102,7 @@
             // tsmiAbout
             // 
             this.tsmiAbout.Name = "tsmiAbout";
-            this.tsmiAbout.Size = new System.Drawing.Size(157, 30);
+            this.tsmiAbout.Size = new System.Drawing.Size(224, 30);
             this.tsmiAbout.Text = "&About";
             this.tsmiAbout.Click += new System.EventHandler(this.tsmiAbout_Click);
             // 
@@ -111,14 +113,13 @@
             this.coPhonogram,
             this.chSoundPath,
             this.chExplain});
-            this.lvwWord.Dock = System.Windows.Forms.DockStyle.Fill;
             this.lvwWord.Font = new System.Drawing.Font("微軟正黑體", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
             this.lvwWord.FullRowSelect = true;
             this.lvwWord.HideSelection = false;
-            this.lvwWord.Location = new System.Drawing.Point(0, 33);
+            this.lvwWord.Location = new System.Drawing.Point(0, 72);
             this.lvwWord.Margin = new System.Windows.Forms.Padding(4);
             this.lvwWord.Name = "lvwWord";
-            this.lvwWord.Size = new System.Drawing.Size(1067, 529);
+            this.lvwWord.Size = new System.Drawing.Size(1067, 490);
             this.lvwWord.TabIndex = 1;
             this.lvwWord.UseCompatibleStateImageBehavior = false;
             this.lvwWord.View = System.Windows.Forms.View.Details;
@@ -160,6 +161,13 @@
             this.tsslMessage.Size = new System.Drawing.Size(71, 19);
             this.tsslMessage.Text = "Message";
             // 
+            // txtSearch
+            // 
+            this.txtSearch.Font = new System.Drawing.Font("Microsoft JhengHei UI", 9F);
+            this.txtSearch.Name = "txtSearch";
+            this.txtSearch.Size = new System.Drawing.Size(100, 29);
+            this.txtSearch.TextChanged += new System.EventHandler(this.txtSearch_TextChanged);
+            // 
             // frmTSVFile
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 15F);
@@ -200,6 +208,7 @@
         private System.Windows.Forms.ToolStripMenuItem tsmiExit;
         private System.Windows.Forms.ToolStripMenuItem tsmiHelp;
         private System.Windows.Forms.ToolStripMenuItem tsmiAbout;
+        private System.Windows.Forms.ToolStripTextBox txtSearch;
     }
 }
 
