@@ -16,7 +16,7 @@
 
 <img width="997" height="597" alt="image" src="https://github.com/user-attachments/assets/76925f86-2f3b-4bb6-954e-cbf97aebecd8" />
 
-3.在Help右側的搜尋框輸入字母，即可篩選出相關的單字
+3.在Help右側的搜尋框輸入字母，即可篩選出相關的單字(拼字、發音、解釋、音檔路徑只要其中一個符合，就會被篩選出來)
 
 <img width="998" height="598" alt="image" src="https://github.com/user-attachments/assets/4169e445-8dc1-4858-ba7e-dd422fa384be" />
 
